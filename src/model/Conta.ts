@@ -52,7 +52,7 @@ export class Conta {
     }
 
     public set saldo(saldo: number) {
-        this._saldo;
+        this._saldo = saldo;
     }
 
     public sacar(valor: number): boolean {
