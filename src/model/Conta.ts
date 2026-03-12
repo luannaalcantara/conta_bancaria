@@ -1,6 +1,6 @@
 import readlinesync = require("readline-sync");
 
-export class Conta {
+export abstract class Conta {
 
     private _numero: number;
     private _agencia: number;
@@ -84,12 +84,12 @@ export class Conta {
 
         }
         console.log("\n\n**********************************************************");
-        console.log("Dados da Conta:");
+        console.log("Dados da Conta: ");
         console.log("**********************************************************");
         console.log("Numero da Conta: " + this._numero);
         console.log("Agencia: " + this._agencia);
         console.log("Tipo da Conta: " + tipo);
-        console.log("Titulo:" + this._titular)
+        console.log("Titulo: " + this._titular)
         console.log("Saldo: " + this._saldo.toFixed(2));
 
     }

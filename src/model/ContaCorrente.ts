@@ -1,6 +1,7 @@
 import { Conta } from "./Conta";
 
 export class ContaCorrente extends Conta {
+  [x: string]: any;
 
     private _limite: number;
 
